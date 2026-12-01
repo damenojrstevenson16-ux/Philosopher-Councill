@@ -1,0 +1,20 @@
+{
+  "name": "philosopher-council",
+  "version": "1.0.0",
+  "description": "Think through a personal decision with Epictetus, Aristotle, Mill and Sartre.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "build:artifact": "python3 artifact/build.py"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "private": true
+}
